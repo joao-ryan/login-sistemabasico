@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema full-stack login</title>
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/loading.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-content">
+      <div class="spinner-container">
+        <div class="spinner"></div>
+        <div class="spinner-inner"></div>
+      </div>
+      <h2 class="loading-text">Carregando...</h2>
+      <div class="loading-bar">
+        <div class="loading-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Imagem de fundo -->
+  <div class="background">
+    <img src="/assets/img/backblue.png" alt="Background">
+  </div>
+
+  <!-- Container principal -->
+  <main class="login-container">
+
+    <div class="imagem-astronauta">
+      <img src="/assets/img/422878-PDRRWQ-220.jpg" alt="">
+    </div>
+
+    <!-- Divisor vertical -->
+    <div class="vertical-divider"></div>
+
+    <!-- Área do formulário -->
+    <section class="login-section">
+
+      <!-- Formulário -->
+
+      <div class="fundo-form">
+        <form class="login-form" id="loginForm">
+          <header class="login-header">
+            <h1>Seja bem-vindo(a)!</h1>
+            <p>Entre com suas credenciais para continuar</p>
+          </header>
+
+
+          <!-- Campo Email -->
+          <div class="form-group">
+            <label for="email">Email</label>
+            <div class="input-container">
+              <i class="bi bi-person-circle"></i>
+              <input type="email" id="email" placeholder="Digite seu email" required>
+            </div>
+          </div>
+
+          <!-- Campo Senha -->
+          <div class="form-group">
+            <label for="senha">Senha</label>
+            <div class="input-container">
+              <i class="bi bi-lock-fill"></i>
+              <input type="password" id="senha" placeholder="Digite sua senha" required>
+            </div>
+          </div>
+
+          <!-- Lembrar-me -->
+          <div class="remember-me">
+            <input type="checkbox" id="remember">
+            <label for="remember">Lembrar-me</label>
+          </div>
+
+          <!-- Botão de login -->
+          <button type="submit" class="btn-login">Entrar</button>
+
+          <!-- Link de cadastro -->
+          <p class="signup-link">
+            Não tem uma conta? <a href="#">Cadastre-se</a>
+          </p>
+        </form>
+
+        <!-- Divisor "ou entre com" -->
+        <div class="divider-text">
+          <span>ou entre com</span>
+        </div>
+
+        <!-- Redes sociais -->
+        <div class="social-login">
+          <button class="social-btn facebook" aria-label="Login com Facebook">
+            <i class="bi bi-facebook"></i>
+          </button>
+          <button class="social-btn google" aria-label="Login com Google">
+            <i class="bi bi-google"></i>
+          </button>
+          <button class="social-btn github" aria-label="Login com GitHub">
+            <i class="bi bi-github"></i>
+          </button>
+          <button class="social-btn linkedin" aria-label="Login com LinkedIn">
+            <i class="bi bi-linkedin"></i>
+          </button>
+        </div>
+
+        <!-- Links do rodapé -->
+        <footer class="login-footer">
+          <a href="#">Termos de uso</a>
+          <a href="#">Política de privacidade</a>
+          <a href="#">Ajuda</a>
+        </footer>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="/assets/js/loading.js"></script>
+  <script src="/assets/js/login.js"></script>
+
+</body>
+
+</html>
